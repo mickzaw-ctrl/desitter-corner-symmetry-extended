@@ -1,0 +1,56 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+\usepackage{hyperref}
+
+\title{\textbf{Cosmological Constant as a Residual Defect of Discrete Corner Symmetry on the de Sitter Horizon}}
+\author{Michał Ślusarczyk \\ \small Independent Researcher}
+\date{\today \ (Draft Outline)}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+We extend the discrete Boundary Consistency Condition (BCC) from black hole event horizons to the cosmological de Sitter horizon. By elevating the discrete corner symmetry group $G_{\rm BCC} \simeq \mathbb{Z}_2^3$ to a fundamental constraint on the holographic vacuum, we demonstrate that the bare cosmological constant is dynamically sequestered. However, because the physical universe is not perfectly static (FRW evolution implies $\dot{H} \neq 0$), the null-swap involution ($U_n: \ell \leftrightarrow n$) is strictly broken by the asymmetric expansion scalars of the trapping horizon. We show that evaluating the vacuum stress tensor under this weakly broken symmetry leaves a residual defect energy density $\rho_{\Lambda} \sim H_0^2 M_{\rm Pl}^2$, elegantly reproducing the observed value of Dark Energy without fine-tuning.
+\end{abstract}
+
+\section{Introduction and the Cosmological Horizon}
+In standard QFT, the vacuum expectation value of the stress-energy tensor diverges quartically, $\langle T_{\mu\nu} \rangle \sim M_{\rm Pl}^4 g_{\mu\nu}$, leading to the $10^{120}$ cosmological constant problem. In a recent work [cite Paper 1], we proved that imposing a discrete $\mathbb{Z}_2^3$ corner symmetry on a bifurcate Killing horizon exactly cancels parity-odd topological vacuum contributions via group-averaging.
+
+Here, we apply this framework to the cosmological observer's horizon. In static de Sitter (dS) coordinates, the horizon at $r = L = \sqrt{3/\Lambda}$ possesses a bifurcate junction $\Sigma = S^2$. The BCC generators are:
+\begin{enumerate}
+    \item $U_s$: Modular CRT reflection across the observer-horizon.
+    \item $U_n$: Null swap $\ell \leftrightarrow n$, interchanging incoming and outgoing light rays at $r=L$.
+    \item $U_p$: Transverse spatial parity on the $S^2$ boundary.
+\end{enumerate}
+
+\section{Perfect Sequestering on Exact de Sitter}
+If the universe were a perfect, eternal de Sitter space, $\Sigma$ would be strictly non-expanding ($\theta_\ell = \theta_n = 0$). The group-averaging projector $\Pi_{\rm BCC} = \frac{1}{8} \sum_{g} U_g$ acts on the boundary Hilbert space.
+\begin{itemize}
+    \item \textbf{Topological Sector:} Parity-odd anomalous currents strictly vanish ($\eta_{\rm BCC} = 0$) due to $\{U_p, D_\Sigma\} = 0$.
+    \item \textbf{Volume vs Boundary:} Following holographic equipartition, the bulk volume modes must map to the invariant singlet sector on the corner. The infinite bulk hierarchy of modes is projected out, severely regulating $\langle T_{\mu\nu}^{\rm even} \rangle$.
+\end{itemize}
+
+\section{Dynamic Symmetry Breaking: The Residual Defect}
+Our universe contains matter and radiation, making it an evolving FRW spacetime rather than pure dS. The horizon is a dynamic trapping horizon, moving outward.
+Consequently, the expansion scalars along the null normals are asymmetric:
+\begin{equation}
+    \Delta \theta = \theta_\ell - \theta_n \propto \dot{H}.
+\end{equation}
+Because $\Delta \theta \neq 0$, the exact isometry $U_n$ is broken. The projector $\Pi_{\rm BCC}$ is deformed into an approximate projector $\widetilde{\Pi}_{\rm BCC}$. 
+When evaluated on the physical vacuum state, the commutator between the broken symmetry and the Hamiltonian does not vanish exactly:
+\begin{equation}
+    [\widetilde{\Pi}_{\rm BCC}, H_{\rm bulk}] \sim \mathcal{O}(H_0 L_{\rm Pl}).
+\end{equation}
+The residual vacuum energy surviving the broken projection is no longer exactly zero, but scales as the breaking parameter squared multiplied by the UV cutoff squared:
+\begin{equation}
+    \rho_{\Lambda}^{\rm observed} = \langle \Omega | \widetilde{\Pi}_{\rm BCC} \, T_{00} \, \widetilde{\Pi}_{\rm BCC} | \Omega \rangle \sim \frac{1}{L^2} \sim H_0^2 M_{\rm Pl}^2.
+\end{equation}
+
+\section{Conclusion}
+Dark energy is not a fundamental property of the bulk volume, nor is it a finely-tuned scalar field. It is a \emph{corner effect}—a residual defect of the discrete $\mathbb{Z}_2^3$ holography, sourced purely by the fact that the observer's cosmological horizon is slowly expanding. This naturally explains why $\rho_\Lambda$ is intrinsically tied to the present-day Hubble parameter $H_0$.
+
+\end{document}
